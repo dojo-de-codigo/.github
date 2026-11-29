@@ -29,7 +29,7 @@ Nos inspiramos no formato clássico dos **Coding Dojos**, com revezamento entre 
 
 ## 🤝 Como participar
 - Fique ligado no nosso site e redes sociais:
-  - Site: (em breve) <!--[https://dojodecodigo.com.br](https://dojodecodigo.com.br)-->
+  - Site: [dojo-de-codigo.github.io](https://dojo-de-codigo.github.io/)
   - GitHub: [@dojo-de-codigo](https://github.com/dojo-de-codigo)
   - Canal do YouTube (em breve)
 - Inscreva-se pelo formulário de participação (em breve) <!--[formulário de participação](https://forms.gle/exemplo)-->
