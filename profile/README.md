@@ -32,7 +32,7 @@ Nos inspiramos no formato clássico dos **Coding Dojos**, com revezamento entre 
   - Site: [dojo-de-codigo.github.io](https://dojo-de-codigo.github.io/)
   - GitHub: [@dojo-de-codigo](https://github.com/dojo-de-codigo)
   - Canal do YouTube (em breve)
-- Inscreva-se pelo formulário de participação (em breve) <!--[formulário de participação](https://forms.gle/exemplo)-->
+- Inscreva-se pelo [formulário de participação](https://docs.google.com/forms/d/e/1FAIpQLSdqgbpG34hdU0JmzkufgAgJi7sGYoXqKi2VzHzV-5Q7ZbJpgQ/viewform)
 - Compareça no horário e contribua com entusiasmo!
 
 ---
