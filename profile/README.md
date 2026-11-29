@@ -30,6 +30,9 @@ Nos inspiramos no formato clássico dos **Coding Dojos**, com revezamento entre 
 ## 🤝 Como participar
 - Fique ligado no nosso site e redes sociais:
   - Site: [dojo-de-codigo.github.io](https://dojo-de-codigo.github.io/)
+  - Wiki & Guia completo: [dojo-de-codigo.github.io/wiki](https://dojo-de-codigo.github.io/wiki/)
+  - Timer ao vivo: [dojo-de-codigo.github.io/timer](https://dojo-de-codigo.github.io/timer/)
+  - Template de repositórios: [dojo-template](https://github.com/dojo-de-codigo/dojo-template)
   - GitHub: [@dojo-de-codigo](https://github.com/dojo-de-codigo)
   - Canal do YouTube (em breve)
 - Inscreva-se pelo [formulário de participação](https://docs.google.com/forms/d/e/1FAIpQLSdqgbpG34hdU0JmzkufgAgJi7sGYoXqKi2VzHzV-5Q7ZbJpgQ/viewform)
