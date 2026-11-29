@@ -65,6 +65,6 @@ Nos inspiramos no formato clássico dos **Coding Dojos**, com revezamento entre 
 
 ---
 
-Feito com ❤️ por e para a comunidade. Bora codar juntos!
+Idealizado por [Gabriel Gomes (@gfgomes)](https://github.com/gfgomes) · Feito com ❤️ por e para a comunidade. Bora codar juntos!
 
 > "A melhor maneira de aprender é ensinando. A segunda melhor é praticando em grupo."
