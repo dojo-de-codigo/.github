@@ -36,6 +36,7 @@ Exploramos todos os formatos de **Coding Dojo** (**Randori**, **Prepared Kata**,
   - GitHub: [@dojo-de-codigo](https://github.com/dojo-de-codigo)
   - Canal do YouTube (em breve)
 - Inscreva-se pelo [formulário de participação](https://forms.gle/S4WWQpSMgUM35o6h6)
+- Envie sugestões e melhorias pelo [formulário de feedback](https://forms.gle/xRiMiqTEw5tb6pgy6)
 - Compareça no horário e contribua com entusiasmo!
 
 ---
