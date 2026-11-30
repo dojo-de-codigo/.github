@@ -1,6 +1,6 @@
 # 🥋 Dojô de Código
 
-O **Dojô de Código**, inspirado no conceito de [*Coding Dojo* 🔗](https://pt.wikipedia.org/wiki/Coding_Dojo) (e neste [guia da DevMedia](https://www.devmedia.com.br/o-que-e-o-coding-dojo/30517)), é uma iniciativa colaborativa, gratuita e aberta para desenvolvedores que desejam praticar suas habilidades de programação de forma leve, divertida e em grupo.
+O **Dojô de Código** é uma iniciativa colaborativa, gratuita e aberta para desenvolvedores que desejam praticar suas habilidades de programação de forma leve, divertida e em grupo. *(Para saber mais sobre Coding Dojo, confira a [Wikipédia](https://pt.wikipedia.org/wiki/Coding_Dojo) e este [artigo da DevMedia](https://www.devmedia.com.br/o-que-e-o-coding-dojo/30517).)*
 
 
 Exploramos todos os formatos de **Coding Dojo** (**Randori**, **Prepared Kata**, **Kake**) e também o [**Dojô Agêntico** com agentes de IA](https://wonderingsolutions.com/notes/agentic-development-dojo/), com revezamento entre **piloto** e **copiloto**, resolvendo desafios reais de programação (katas), com tempo limitado e foco total na **prática e na evolução conjunta**.
