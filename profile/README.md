@@ -8,7 +8,7 @@ Exploramos todos os formatos de **Coding Dojo** (**Randori**, **Prepared Kata**,
 ---
 
 ## 🔄 Como funciona?
-- Nos reunimos online (e futuramente presencialmente)
+- Nos reunimos online e presencialmente
 - Rodamos um desafio de programação com tempo e papéis definidos
 - A cada rodada, trocamos o piloto (quem digita) e copiloto (quem orienta)
 - Todos os participantes podem ver, debater e aprender em conjunto
@@ -59,7 +59,6 @@ Exploramos todos os formatos de **Coding Dojo** (**Randori**, **Prepared Kata**,
 ---
 
 **🚀 Em breve:**
-- Dojos presenciais
 - Certificados de participação
 - Ranking de contribuintes
 - Mentorias e rodadas especiais temáticas
