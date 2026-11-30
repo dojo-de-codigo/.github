@@ -35,7 +35,7 @@ Nos inspiramos no formato clássico dos **Coding Dojos**, com revezamento entre 
   - Template de repositórios: [dojo-template](https://github.com/dojo-de-codigo/dojo-template)
   - GitHub: [@dojo-de-codigo](https://github.com/dojo-de-codigo)
   - Canal do YouTube (em breve)
-- Inscreva-se pelo [formulário de participação](https://docs.google.com/forms/d/e/1FAIpQLSdqgbpG34hdU0JmzkufgAgJi7sGYoXqKi2VzHzV-5Q7ZbJpgQ/viewform)
+- Inscreva-se pelo [formulário de participação](https://forms.gle/S4WWQpSMgUM35o6h6)
 - Compareça no horário e contribua com entusiasmo!
 
 ---
